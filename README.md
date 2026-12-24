@@ -12,6 +12,9 @@ Certificates and awards for **Mohamed Kamel Elzayat**, renewable energy engineer
 | Climate Action, Certificate of Completion (4 weeks, 13 lessons, self-paced) | Completed 22 December 2026, issued 23 December 2026 | Egypt The Dream Foundation for Development and Innovation (EDFDI) | [PDF](edfdi/edfdi-climate-action-2026-12-22.pdf), [verify online](https://edfdi.org/en/certificates/EDFDI-CERT-26-59334857-1) |
 | Communication Skills, Certificate of Completion (4 weeks, 14 lessons, self-paced) | Completed 22 December 2026, issued 23 December 2026 | Egypt The Dream Foundation for Development and Innovation (EDFDI) | [PDF](edfdi/edfdi-communication-skills-2026-12-22.pdf), [verify online](https://edfdi.org/en/certificates/EDFDI-CERT-26-72189540-2) |
 | Digital Professional Identity, Certificate of Completion (4 weeks, 14 lessons, self-paced) | Completed 22 December 2026, issued 23 December 2026 | Egypt The Dream Foundation for Development and Innovation (EDFDI) | [PDF](edfdi/edfdi-digital-professional-identity-2026-12-22.pdf), [verify online](https://edfdi.org/en/certificates/EDFDI-CERT-26-96514791-6) |
+| The Story of Software, Certificate of Completion | Completed 22 December 2026, issued 24 December 2026 | Egypt The Dream Foundation for Development and Innovation (EDFDI) | [PDF](edfdi/edfdi-the-story-of-software.pdf) |
+| Talking to Machines, Certificate of Completion | Completed 22 December 2026, issued 24 December 2026 | Egypt The Dream Foundation for Development and Innovation (EDFDI) | [PDF](edfdi/edfdi-talking-to-machines.pdf) |
+| How Machines Learn, Certificate of Completion | Completed 23 December 2026, issued 24 December 2026 | Egypt The Dream Foundation for Development and Innovation (EDFDI) | [PDF](edfdi/edfdi-how-machines-learn.pdf) |
 
 ## Notes
 
